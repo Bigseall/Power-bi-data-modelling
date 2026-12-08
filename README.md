@@ -13,13 +13,13 @@ The model is a **galaxy schema**: multiple fact tables sharing common dimensions
 - `dim_products`
 - `dim_geo`
 - `dim_campaign`
-- `dim_order_flags` (junk dimension)
+- `dim_order_flags`
 - `dim_date`
 
 **Fact tables**
 - `fact_sales`
 - `fact_inventory`
 - `fact_campaign`
-- `fact_promotion_coverage` (factless fact)
+- `fact_promotion_coverage`
 - `fact_order_process`
 - `fact_sales_targets`
